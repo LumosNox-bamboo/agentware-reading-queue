@@ -1,0 +1,24 @@
+{
+  "message": {
+    "items": [
+      {
+        "DOI": "10.1371/journal.pcbi.1003285",
+        "title": ["Ten Simple Rules for Reproducible Computational Research"],
+        "type": "journal-article",
+        "issued": {"date-parts": [[2013, 10, 24]]}
+      },
+      {
+        "DOI": "10.1038/s41562-016-0021",
+        "title": ["A manifesto for reproducible science"],
+        "type": "journal-article",
+        "issued": {"date-parts": [[2017, 1, 10]]}
+      },
+      {
+        "DOI": "10.1126/science.aac4716",
+        "title": ["Estimating the reproducibility of psychological science"],
+        "type": "journal-article",
+        "issued": {"date-parts": [[2015, 8, 28]]}
+      }
+    ]
+  }
+}
