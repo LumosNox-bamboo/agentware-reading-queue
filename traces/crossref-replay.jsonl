@@ -1,0 +1,4 @@
+{"time": "2026-11-28T10:33:26.070718+00:00", "event": "request_read", "run": "5ba31d01ef5f3fef1482", "mode": "sample", "topic": "computational reproducibility statistics", "since": "2024-01-01", "take": 4}
+{"time": "2026-11-28T10:33:26.074652+00:00", "event": "source_read", "accepted": 21, "rejected": 9, "duplicates": 0, "matching": 17, "sha256": "38d97e991ccec1cb6a36297ee2bd66e1c1a1113523c9492ad38cc97a047e292b"}
+{"time": "2026-11-28T10:33:26.074914+00:00", "event": "queue_selected", "run": "5ba31d01ef5f3fef1482", "dois": ["10.1145/3641525.3663623", "10.31222/osf.io/rv6xd", "10.1145/3820002.3828589", "10.59350/st22m-vaz89"]}
+{"time": "2026-11-28T10:33:26.075516+00:00", "event": "report_written", "run": "5ba31d01ef5f3fef1482", "report": "reports/5ba31d01ef5f3fef1482.md"}
