@@ -1,0 +1,486 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 271191,
+    "items": [
+      {
+        "DOI": "10.1098/rsos.252489/v1/review2",
+        "title": [
+          "Review for \"Overcoming Barriers to Computational Reproducibility\""
+        ],
+        "type": "peer-review",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              18
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1098/rsos.252489/v1/review1",
+        "title": [
+          "Review for \"Overcoming Barriers to Computational Reproducibility\""
+        ],
+        "type": "peer-review",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              15
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.59350/vpfzy-wrr35",
+        "title": [
+          "Why computational reproducibility matters"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              20
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.59350/fxw9w-6h613",
+        "title": [
+          "Why computational reproducibility matters"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              20
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1098/rsos.252489/v1/decision1",
+        "title": [
+          "Decision letter for \"Overcoming Barriers to Computational Reproducibility\""
+        ],
+        "type": "peer-review",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1098/rsos.252489/v2/decision1",
+        "title": [
+          "Decision letter for \"Overcoming Barriers to Computational Reproducibility\""
+        ],
+        "type": "peer-review",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              17
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.59350/st22m-vaz89",
+        "title": [
+          "Automatic computational reproducibility checks with Metacheck"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.59350/swn8y-zfe39",
+        "title": [
+          "Automatic computational reproducibility checks with Metacheck"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.31222/osf.io/rv6xd",
+        "title": [
+          "Unintended Code Errors and Computational Reproducibility"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              11,
+              8
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1162/99608f92.ea5e6f9a",
+        "title": [
+          "After Computational Reproducibility: Scientific Reproducibility and Trustworthy AI"
+        ],
+        "type": "journal-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              24
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1145/3820002.3828589",
+        "title": [
+          "Reproducibility Challenges in Computational Network Science: Evidence, Causes, and Recommendations"
+        ],
+        "type": "proceedings-article",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              20
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1145/3736731.3746160",
+        "title": [
+          "CompRep: A Dataset For Computational Reproducibility"
+        ],
+        "type": "proceedings-article",
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              29
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1016/b978-0-443-13829-4.00011-8",
+        "title": [
+          "Introduction to the logic of probability and statistics"
+        ],
+        "type": "book-chapter",
+        "issued": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.2139/ssrn.4811513",
+        "title": [
+          "The Economics of Computational Reproducibility"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1016/b978-0-443-13829-4.00022-2",
+        "title": [
+          "The logic of probability and statistics"
+        ],
+        "type": "book-chapter",
+        "issued": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1145/3641525.3663623",
+        "title": [
+          "Evaluating Tools for Enhancing Reproducibility in Computational Scientific Experiments"
+        ],
+        "type": "proceedings-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              18
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1145/3641525.3663629",
+        "title": [
+          "Reproscreener: Leveraging LLMs for Assessing Computational Reproducibility of Machine Learning Pipelines"
+        ],
+        "type": "proceedings-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              18
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1002/sim.10218",
+        "title": [
+          "Nonparametric Biomarker Based Treatment Selection With Reproducibility Data"
+        ],
+        "type": "journal-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              18
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.31219/osf.io/nce4y_v2",
+        "title": [
+          "Using Open Data to Create Applied Statistics Assessments on Reproducibility and Replicability"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              4,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1098/rsos.260949/v1/review1",
+        "title": [
+          "Review for \"An Empirical Assessment of Data Sharing and Computational Reproducibility in Sociology\""
+        ],
+        "type": "peer-review",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              16
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1080/10618600.2024.2319476",
+        "title": [
+          "The Journal of Computational and Graphical Statistics 2023 Associate Editors"
+        ],
+        "type": "journal-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.31219/osf.io/nce4y",
+        "title": [
+          "Using Open Data to Create Applied Statistics Assessments on Reproducibility and Replicability"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.31219/osf.io/nce4y_v1",
+        "title": [
+          "Using Open Data to Create Applied Statistics Assessments on Reproducibility and Replicability"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.5772/intechopen.1011433",
+        "title": [
+          "Introductory Chapter: Computational Statistics"
+        ],
+        "type": "book-chapter",
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              16
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1098/rsos.260949/v1/review2",
+        "title": [
+          "Review for \"An Empirical Assessment of Data Sharing and Computational Reproducibility in Sociology\""
+        ],
+        "type": "peer-review",
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1016/s0167-9473(24)00087-2",
+        "title": [
+          "Editorial Board"
+        ],
+        "type": "journal-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1016/s0167-9473(24)00066-5",
+        "title": [
+          "Editorial Board"
+        ],
+        "type": "journal-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              8
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1016/s0167-9473(23)00192-5",
+        "title": [
+          "Editorial Board"
+        ],
+        "type": "journal-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1101/2024.08.05.606644",
+        "title": [
+          "Statistics in service of metascience: Measuring replication distance with reproducibility rate"
+        ],
+        "type": "posted-content",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              8,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1016/s0167-9473(23)00207-4",
+        "title": [
+          "Editorial Board"
+        ],
+        "type": "journal-article",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              3
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 30,
+    "query": {
+      "start-index": 0,
+      "search-terms": null
+    }
+  }
+}
