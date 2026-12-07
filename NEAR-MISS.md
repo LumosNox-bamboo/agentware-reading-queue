@@ -11,3 +11,5 @@ For my own literature searches, the useful check is whether the assistant actual
 [Crossref replay trace](traces/crossref-replay.jsonl) · [Generated brief](traces/example-brief.md) · [Demo video](reading-queue-demo.webm)
 
 Prepared for The Near Miss, [Hackathon Raptors' Agentware challenge](https://www.agentwarehack.com/brief/#the-near-miss). The event's official Trap Pack is separate from these local tests.
+
+The [FileClerk](https://fileclerk.co.uk/) team sponsors additional awards for The Near Miss.
